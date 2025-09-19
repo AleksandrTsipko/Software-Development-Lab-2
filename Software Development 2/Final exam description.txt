@@ -1,0 +1,13 @@
+The C++ program FinalExam.cpp manipulates a 5x3 matrix of doubles, providing a menu-driven interface with the following functionality:
+
+Enter Data: Prompts the user to input values for each element in the 5x3 matrix, ensuring values are between -1.5 and 3.5.
+Sum of Negative Numbers: Calculates and displays the sum of all negative numbers in the matrix.
+Show Data: Displays the current contents of the matrix in a formatted way.
+Count Elements with Value 2.5: Counts and displays how many elements in the matrix are exactly 2.5.
+Exit: Terminates the program.
+
+The program uses a global 5x3 matrix and includes input validation, assertions to ensure valid row counts, and a loop to repeatedly display the menu until the user chooses to exit.
+
+Here you can also find the link to the university's repository where all the labs were done:
+
+https://github.com/COMP118-02-AleksandrTsipko
